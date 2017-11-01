@@ -11,3 +11,5 @@ The following need to be implemented for the application to be production ready:
 * Send logs using logstash to StatsD, then Graphite. Index the logs using ElasticSearch
 * Expose the logs in Kibana
 * Expose the Graphite metrics in Grafana
+* Use Enums for condition, currency, and category
+* Create separate table for condition, currency, and category and link to offers table using their ID
