@@ -6,3 +6,8 @@ The following need to be implemented for the application to be production ready:
 * Create endpoint for editing offer metadata
 * Send SNS if offer is about to expire
 * Create Swagger documentation, update schema URLs
+* Send application metrics using Kamon to StatsD, then Graphite
+* Send system metrics using collectd to Graphite
+* Send logs using logstash to StatsD, then Graphite. Index the logs using ElasticSearch
+* Expose the logs in Kibana
+* Expose the Graphite metrics in Grafana
