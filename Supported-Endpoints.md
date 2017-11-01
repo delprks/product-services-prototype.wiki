@@ -49,7 +49,7 @@ You can create an offer by POSTing the following: to http://0.0.0.0:8080/offers
 
 ### PUT endpoint
 
-You can update the status of an offer (available/cancelled) sending a PUT request to: http://0.0.0.0:8080/offers/36/status (36 is the offer ID)
+You can update the status of an offer (available/cancelled) by sending a PUT request to: http://0.0.0.0:8080/offers/36/status (36 is the offer ID)
 
 **Header:**
 
