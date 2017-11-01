@@ -1,3 +1,5 @@
+### GET endpoints
+
 List of all (available) offers: http://0.0.0.0:8080/offers
 
 Information about a single offer by offer ID: http://0.0.0.0:8080/offers/35
