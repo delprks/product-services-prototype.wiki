@@ -47,9 +47,22 @@ You can create an offer by POSTing the following: to http://0.0.0.0:8080/offers
       "category": "smart phones"
     }
 
-d
+### PUT endpoint
 
+You can update the status of an offer (available/cancelled) sending a PUT request to: http://0.0.0.0:8080/offers/36/status (36 is the offer ID)
 
+**Header:**
 
+    Content-Type: application/json
 
+**Body to cancel an offer:**
 
+    {
+      "status": "cancelled"
+    }
+
+**Body to restore an offer:**
+
+    {
+      "status": "available"
+    }
